@@ -35,3 +35,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# Security: never commit secrets, env files, or private keys
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.jks
+*.p12
+*.pfx
+*firebase-adminsdk*.json
+firebase-credentials.json
